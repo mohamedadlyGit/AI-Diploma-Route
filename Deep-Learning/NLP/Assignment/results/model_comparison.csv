@@ -1,0 +1,4 @@
+Model,Accuracy,Macro precision,Macro recall,Macro F1
+RNN,0.8075,0.7917,0.7999,0.7953
+LSTM,0.8397,0.8312,0.8253,0.8281
+DistilBERT,0.911,0.9136,0.8948,0.903
