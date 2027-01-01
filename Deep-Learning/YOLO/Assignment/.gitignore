@@ -1,0 +1,6 @@
+# Keep the original exports once. train.py unpacks them on first use.
+/datasets/*/*
+!/datasets/*/export.zip
+*.cache
+.ipynb_checkpoints/
+__pycache__/

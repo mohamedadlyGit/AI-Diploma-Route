@@ -1,0 +1,5 @@
+datasets/*/export.zip filter=lfs diff=lfs merge=lfs -text
+*.mp4 binary
+*.pt binary
+*.ipynb text eol=lf
+*.csv text eol=lf
